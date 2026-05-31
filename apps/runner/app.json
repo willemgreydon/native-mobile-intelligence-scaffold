@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Runner",
+    "slug": "runner",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "runner",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.scaffold.runner",
+      "backgroundColor": "#060608"
+    },
+    "android": {
+      "package": "com.scaffold.runner",
+      "backgroundColor": "#060608"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": ["expo-router", "expo-system-ui"],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "splash": {
+      "backgroundColor": "#060608",
+      "resizeMode": "contain"
+    }
+  }
+}

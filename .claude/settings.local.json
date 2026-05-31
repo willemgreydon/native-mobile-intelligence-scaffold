@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm install *)",
+      "Bash(npm view *)",
+      "Bash(python3 -c \"import sys,json; vs=[v for v in json.load\\(sys.stdin\\) if v.startswith\\('18.'\\)]; print\\('Last React 18.x:', vs[-1]\\)\")",
+      "Bash(python3 -c \"import sys,json; vs=json.load\\(sys.stdin\\); stable=[v for v in vs if not any\\(x in v for x in ['-','beta','alpha','rc']\\) and v.startswith\\('5'\\)]; print\\('Latest stable Expo 5x:', stable[-5:]\\)\")",
+      "Bash(python3 -c \"import sys,json; vs=json.load\\(sys.stdin\\); stable=[v for v in vs if not any\\(x in v for x in ['-','beta','alpha','rc']\\)]; print\\('Latest expo-router:', stable[-3:]\\)\")",
+      "Bash(pnpm typecheck *)",
+      "Bash(pnpm --filter pilot-native typecheck)",
+      "Bash(pnpm --filter \"@scaffold/native-docs\" lint)",
+      "Bash(mkdir -p \\\\ *)"
+    ],
+    "additionalDirectories": [
+      "/Users/clausrainer/Desktop/native-mobile-intelligence-scaffold/.claude"
+    ]
+  }
+}

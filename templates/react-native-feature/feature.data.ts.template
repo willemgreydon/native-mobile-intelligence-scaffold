@@ -1,0 +1,18 @@
+// __FEATURE_NAME__ feature data
+// Replace with real data shape and content
+
+export type __FEATURE_PASCAL__Item = {
+  id: string;
+  label: string;
+  description: string;
+  status: "active" | "inactive" | "pending";
+};
+
+export const __FEATURE_CAMEL__Items: __FEATURE_PASCAL__Item[] = [
+  {
+    id: "__FEATURE_NAME__-1",
+    label: "Example Item",
+    description: "Description of example item",
+    status: "active",
+  },
+];

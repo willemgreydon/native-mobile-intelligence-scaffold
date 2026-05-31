@@ -1,0 +1,40 @@
+# App Store Listing — __APP_NAME__
+
+## App Name (max 30 chars)
+__APP_NAME__
+
+## Subtitle (max 30 chars)
+[One-line value proposition]
+
+## Category
+[Primary category — e.g. Productivity, Health & Fitness, Education]
+
+## Age Rating
+[4+ / 9+ / 12+ / 17+ — based on content]
+
+## Description (max 4000 chars)
+[First 3 lines are most important — visible before "more"]
+
+[Body paragraphs]
+
+[Feature highlights]
+
+## Keywords (max 100 chars, comma-separated)
+[keyword1], [keyword2], [keyword3]
+
+## What's New (max 4000 chars)
+v__VERSION__
+- [Change 1]
+- [Change 2]
+
+## Support URL
+https://
+
+## Privacy Policy URL
+https://
+
+## Screenshots
+### 6.9" iPhone (required)
+1. [Description of screenshot 1]
+2. [Description of screenshot 2]
+3. [Description of screenshot 3]

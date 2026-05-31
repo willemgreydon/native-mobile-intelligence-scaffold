@@ -1,0 +1,41 @@
+{
+  "name": "native-mobile-intelligence-scaffold",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@11.4.0",
+  "engines": {
+    "node": ">=24.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm dev:pilot",
+    "dev:pilot": "pnpm --filter pilot-native dev",
+    "dev:runner": "pnpm --filter runner dev",
+    "dev:web": "pnpm --filter web dev",
+    "ios": "pnpm --filter pilot-native ios",
+    "ios:runner": "pnpm --filter runner ios",
+    "android": "pnpm --filter pilot-native android",
+    "android:runner": "pnpm --filter runner android",
+    "web": "pnpm --filter pilot-native web",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "doctor": "node scripts/doctor.mjs",
+    "validate": "node scripts/validate-scaffold.mjs",
+    "summary": "node scripts/print-summary.mjs",
+    "create:native": "node scripts/create-project.mjs",
+    "create:feature": "node scripts/create-feature.mjs",
+    "create:screen": "node scripts/create-screen.mjs",
+    "scaffold": "node generators/scaffold-project.mjs",
+    "clean": "node scripts/clean.mjs"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "eslint": "^9.0.0",
+    "prettier": "^3.5.0",
+    "turbo": "^2.0.0"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "{{PROJECT_SLUG}}",
+  "main": "expo-router/entry",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "expo start",
+    "ios": "expo run:ios",
+    "android": "expo run:android",
+    "web": "expo start --web",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf .expo dist"
+  },
+  "dependencies": {
+    "expo": "~56.0.6",
+    "expo-application": "~56.0.3",
+    "expo-constants": "~56.0.16",
+    "expo-device": "~56.0.4",
+    "expo-haptics": "~56.0.3",
+    "expo-linking": "~56.0.12",
+    "expo-router": "~56.2.7",
+    "expo-status-bar": "~56.0.4",
+    "expo-system-ui": "~56.0.5",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-native": "~0.85.3",
+    "react-native-safe-area-context": "~5.8.0",
+    "react-native-screens": "~4.25.2"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.0",
+    "@types/react": "^19.0.0",
+    "eslint": "^9.0.0",
+    "typescript": "^5.7.0"
+  }
+}

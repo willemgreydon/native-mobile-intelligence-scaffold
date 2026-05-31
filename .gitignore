@@ -1,0 +1,47 @@
+# macOS
+.DS_Store
+
+# iOS / Xcode
+build/
+DerivedData/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Android
+.gradle/
+local.properties
+captures/
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# JS / RN
+node_modules/
+.expo/
+.turbo/
+dist/
+.next/
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+pubspec.lock
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+*.p8
+*.mobileprovision
+*.cer
+*.p12
+
+# Logs
+*.log

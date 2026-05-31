@@ -1,0 +1,16 @@
+# TestFlight Release Notes — v__VERSION__ (Build __BUILD__)
+
+## What's New
+- [Feature or fix 1]
+- [Feature or fix 2]
+
+## What to Test
+1. [Core flow 1 with steps]
+2. [Core flow 2 with steps]
+3. [Edge case to check]
+
+## Known Issues
+- [Any known issues that testers should be aware of]
+
+## Feedback
+Please test on physical device if possible. Report crashes via TestFlight feedback or Slack.

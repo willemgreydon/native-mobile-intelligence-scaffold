@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "{{PROJECT_DISPLAY_NAME}}",
+    "slug": "{{PROJECT_SLUG}}",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "{{PROJECT_SLUG}}",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.{{PROJECT_SLUG}}",
+      "backgroundColor": "#0a0a0b"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0a0a0b"
+      },
+      "package": "com.yourcompany.{{PROJECT_SLUG}}",
+      "backgroundColor": "#0a0a0b"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": ["expo-router", "expo-system-ui"],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "splash": {
+      "backgroundColor": "#0a0a0b",
+      "resizeMode": "contain"
+    }
+  }
+}

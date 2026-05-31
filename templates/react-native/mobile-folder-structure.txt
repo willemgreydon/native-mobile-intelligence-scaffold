@@ -1,0 +1,19 @@
+src/
+├── app/
+├── components/
+│   ├── primitives/
+│   └── patterns/
+├── design-system/
+│   ├── tokens.ts
+│   ├── colors.ts
+│   ├── spacing.ts
+│   └── typography.ts
+├── features/
+├── navigation/
+├── services/
+│   ├── api/
+│   ├── analytics/
+│   ├── auth/
+│   └── permissions/
+├── state/
+└── utils/

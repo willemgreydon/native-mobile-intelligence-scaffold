@@ -1,0 +1,19 @@
+{
+  "name": "@scaffold/native-ui",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "typescript": "~5.3.3",
+    "@types/react": "~18.3.12",
+    "react-native": "0.76.3"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  }
+}

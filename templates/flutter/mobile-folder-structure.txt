@@ -1,0 +1,13 @@
+lib/
+├── app/
+├── core/
+│   ├── api/
+│   ├── analytics/
+│   ├── auth/
+│   ├── permissions/
+│   └── theme/
+├── features/
+├── shared/
+│   ├── widgets/
+│   └── models/
+└── main.dart

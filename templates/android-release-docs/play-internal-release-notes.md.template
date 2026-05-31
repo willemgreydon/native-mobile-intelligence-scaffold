@@ -1,0 +1,17 @@
+# Play Store Release Notes — v__VERSION__ (versionCode __VERSION_CODE__)
+
+## What's New (en-US, max 500 chars)
+[Write release notes here. Max 500 characters for Play Store "What's new" section]
+
+## Internal Test Notes
+- Build uploaded to internal testing track
+- Version code: __VERSION_CODE__
+- Test device: [your test device]
+
+## Test Scenarios
+1. [Core flow 1]
+2. [Core flow 2]
+3. [Permissions flow]
+
+## Known Issues
+- [Any known issues]

@@ -1,0 +1,12 @@
+<!-- Add only the permissions your app truly needs. -->
+<key>NSCameraUsageDescription</key>
+<string>We use the camera so you can capture and upload images.</string>
+
+<key>NSPhotoLibraryUsageDescription</key>
+<string>We use photo library access so you can select existing images.</string>
+
+<key>NSLocationWhenInUseUsageDescription</key>
+<string>We use your location only while using the app to show relevant nearby content.</string>
+
+<key>NSMicrophoneUsageDescription</key>
+<string>We use the microphone so you can record audio when you choose to.</string>

@@ -1,0 +1,36 @@
+name: Docs Quality
+
+on:
+  push:
+    paths:
+      - 'docs/**'
+      - 'checklists/**'
+      - 'blueprints/**'
+      - '.claude/**'
+      - '.agents/**'
+      - 'README.md'
+      - 'CLAUDE.md'
+      - 'AGENTS.md'
+
+jobs:
+  docs-check:
+    name: Validate Documentation Structure
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+
+      - name: Enable Corepack
+        run: corepack enable
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Validate scaffold (includes doc presence checks)
+        run: pnpm validate

@@ -1,0 +1,17 @@
+{
+  "name": "native-mobile-intelligence-scaffold",
+  "version": "0.1.0",
+  "defaultPlatforms": ["ios", "android"],
+  "defaultExpoSdkVersion": "52",
+  "templateDir": "templates/expo-app",
+  "docsDir": "docs",
+  "blueprintsDir": "blueprints",
+  "checklistsDir": "checklists",
+  "packagesDir": "packages",
+  "toolingDir": "tooling",
+  "pilotApp": "apps/pilot-native",
+  "meta": {
+    "description": "Production-ready reusable scaffold for iOS and Android native app projects",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,20 @@
+name: Mobile Docs Check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  docs-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check required docs
+        run: |
+          test -f docs/shared/00-project-overview.md
+          test -f docs/shared/02-permission-privacy-matrix.md
+          test -f docs/qa/qa-master-checklist.md
+          test -f docs/security/secure-development.md
+          test -f docs/ai-agent/ai-agent-policy.md
+          echo "Required docs found."
